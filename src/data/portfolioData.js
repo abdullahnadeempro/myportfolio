@@ -45,14 +45,14 @@ export const projects = [
   },
   {
     id: 3,
-    img: "/assets/images/work/img3.png",
+    img: "/assets/images/work/download.png",
     title: "Restaurant Management System",
     category: "fullstack",
     tag: "Full Stack",
     description:
       "Order management, table booking, and inventory system with complete branding.",
     tech: ["React", "Firebase", "Branding"],
-    live: "https://alvent-abdullah-nadeem.netlify.app/",
+    live: "https://bunsmash.vercel.app/",
     featured: true,
   },
 
